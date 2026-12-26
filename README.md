@@ -7,7 +7,7 @@
 <br>
 
 <!-- Rotating typing lines -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2400&pause=800&color=00FF66&center=true&vCenter=true&width=750&lines=System.out.println%28%22Hello%2C+World!%22%29%3B;CSE+student+%7C+Java+%2B+Spring+Boot;Building+software%2C+learning+by+doing;Contributing+to+real-world+projects;Target%3A+GSoC+2027" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2400&pause=800&color=00FF66&center=true&vCenter=true&width=750&lines=System.out.println%28%22Hello%2C+World%21%22%29%3B;CSE+student+%7C+Java+%2B+Spring+Boot;Building+software%2C+learning+by+doing;Contributing+to+real-world+projects;Target%3A+GSoC+2027" alt="Typing SVG" />
 
 <br><br>
 
@@ -28,7 +28,7 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## \[0x01\] // ROOT_ACCESS :: WHOAMI
+## [0x01] // ROOT_ACCESS :: WHOAMI
 
 <div align="center">
   <img src="assets/terminal.svg" width="92%" alt="Animated terminal: whoami, stack, now, motto"/>
@@ -42,7 +42,7 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## \[0x02\] // SYSTEM_MISSION :: DIRECTIVES
+## [0x02] // SYSTEM_MISSION :: DIRECTIVES
 
 <table align="center" width="100%">
 <tr>
@@ -78,7 +78,7 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## \[0x03\] // CYBER_ARSENAL :: TECH_STACK
+## [0x03] // CYBER_ARSENAL :: TECH_STACK
 
 <div align="center">
 
@@ -103,7 +103,7 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## \[0x04\] // ACTIVE_NODES :: PROJECTS
+## [0x04] // ACTIVE_NODES :: PROJECTS
 
 ### 🟢 `NODE_01:` DevelopersHub
 > **Opportunity-discovery platform for students — searchable, filterable, bookmarkable. Backend-first, built in the open.**
@@ -165,7 +165,7 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## \[0x05\] // UPLINK :: OPEN_SOURCE
+## [0x05] // UPLINK :: OPEN_SOURCE
 
 > Working through real issues in **[apache/maven-site](https://github.com/apache/maven-site)** — see my [fork](https://github.com/kunalbuilds-git/maven-site). Long-term target: **GSoC 2027** with an Apache project.
 
@@ -177,7 +177,7 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## \[0x06\] // SYSTEM_TELEMETRY :: CONTRIBUTIONS
+## [0x06] // SYSTEM_TELEMETRY :: CONTRIBUTIONS
 
 <div align="center">
 
@@ -191,7 +191,7 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## \[0x07\] // CLASSIFIED
+## [0x07] // CLASSIFIED
 
 <details>
 <summary><code>$ sudo ./reveal_status.sh</code>  &nbsp;← click to decrypt</summary>
@@ -236,3 +236,4 @@ If you're building things, reading real codebases, or contributing to open sourc
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&animation=twinkle&color=0:0d1117,100:002b11&text=KUNALBUILDS&fontColor=00FF66&fontSize=28&fontAlignY=72" width="100%" alt=""/>
 
 </div>
+````[cite: 2]
