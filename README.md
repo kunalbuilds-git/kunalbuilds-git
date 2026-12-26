@@ -1,7 +1,8 @@
 <div align="center">
 
 <!-- Self-hosted animated header: matrix rain + glitch name + typed tagline -->
-<img src="assets/header.svg" width="100%" alt="KUNAL RAGHUVANSHI :: backend engineer in the making"/>
+<!-- Green terminal fire, inspired by leereilly/gh-yule-log -->
+<img src="assets/fire-header.gif" width="100%" alt="KUNAL RAGHUVANSHI :: compiling greatness, one commit at a time"/>
 
 <br>
 
@@ -231,11 +232,6 @@ If you're building things, reading real codebases, or contributing to open sourc
 <code><b>> while (learning) { build(); break(); debug(); contribute(); }</b></code>
 
 <br><br>
-
-<!-- Seasonal yule log: remove this block in January -->
-<img src="https://github.com/leereilly/gh-yule-log/raw/main/images/gh-yule-log-vanilla.gif" width="100%" alt="Animated terminal Yule log"/>
-
-<sub>🔥 <code>yule_log.exe</code> by <a href="https://github.com/leereilly/gh-yule-log">leereilly/gh-yule-log</a></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&animation=twinkle&color=0:0d1117,100:002b11&text=KUNALBUILDS&fontColor=00FF66&fontSize=28&fontAlignY=72" width="100%" alt=""/>
 
